@@ -8,3 +8,7 @@
 ![richter fight portrait](https://user-images.githubusercontent.com/11641991/203388706-3e194c1a-dd0f-49b8-a9f1-a0b9809d8b0d.png)
 ![thorn fight portrait](https://user-images.githubusercontent.com/11641991/203388712-c18ee644-524f-45c5-947c-aa899114b328.png)
 ![penelope fight portrait](https://user-images.githubusercontent.com/11641991/203388715-d01d54e2-3c65-498e-97fe-56feb6e1a52c.png)
+![sarah](https://user-images.githubusercontent.com/11641991/203388969-ef03fb99-5a93-41c1-b41b-02fa91b26b5e.png)
+![jasmine avatar](https://user-images.githubusercontent.com/11641991/203388986-28eb41eb-2d9a-4786-a7d0-f7f11c740187.png)
+![arch](https://user-images.githubusercontent.com/11641991/203389110-24b23af6-0eb6-4e83-a65f-da31aef8320b.png)
+![poster2](https://user-images.githubusercontent.com/11641991/203389123-7bd2965a-8523-461d-a35d-8078b707c2b5.png)
