@@ -9,10 +9,11 @@
 ![thorn fight portrait](https://user-images.githubusercontent.com/11641991/203388712-c18ee644-524f-45c5-947c-aa899114b328.png)
 ![penelope fight portrait](https://user-images.githubusercontent.com/11641991/203388715-d01d54e2-3c65-498e-97fe-56feb6e1a52c.png)
 ![sarah](https://user-images.githubusercontent.com/11641991/203388969-ef03fb99-5a93-41c1-b41b-02fa91b26b5e.png)
+![gotta go fast](https://user-images.githubusercontent.com/11641991/203394463-b5b107bd-a3ef-4ab1-aaa7-ab84570400ee.png)
 
 ![arch](https://user-images.githubusercontent.com/11641991/203389110-24b23af6-0eb6-4e83-a65f-da31aef8320b.png)
 ![poster2](https://user-images.githubusercontent.com/11641991/203389123-7bd2965a-8523-461d-a35d-8078b707c2b5.png)
-![itch card](https://user-images.githubusercontent.com/11641991/203390918-5db77fed-488a-429b-9e45-6391538f8e1b.png)
+
 ![jasmine avatar](https://user-images.githubusercontent.com/11641991/203393829-87b1ea11-ede6-4a5e-815a-b0a962dc0a99.png)
 
 ![card](https://user-images.githubusercontent.com/11641991/203392297-b6731275-d4a6-41e2-98a4-79a7484fc75a.png)
