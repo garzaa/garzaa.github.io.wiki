@@ -6,4 +6,5 @@
 ![poster pixel](https://user-images.githubusercontent.com/11641991/203387119-f6978a1c-9d2c-4772-9ed3-0edea9417778.png)
 ![penelope fight portrait](https://user-images.githubusercontent.com/11641991/203387496-3f6cf371-9884-4ab1-9456-2badb38c1414.png)
 ![richter fight portrait](https://user-images.githubusercontent.com/11641991/203387501-8977ebb2-deca-4ecc-bff0-b7a86a76eef5.png)
+![thorn fight portrait](https://user-images.githubusercontent.com/11641991/203388328-e34cf7d9-056b-4bda-8bb4-c710edf4bbe8.png)
 ![inventory bg](https://user-images.githubusercontent.com/11641991/203388184-1c1f58cf-babb-4f2d-a491-c9226660703d.png)
